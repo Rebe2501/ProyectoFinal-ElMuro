@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "notas": {
+      ".read": true,
+      "$id": {
+        ".write": "auth != null && !data.exists() && newData.child('uid').val() === auth.uid",
+        ".validate": "newData.child('contenido').isString() && newData.child('contenido').val().length >= 1 && newData.child('contenido').val().length <= 200"
+      }
+    },
+    "perfiles": {
+      ".read": true,
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "nombresUsuario": {
+      ".read": true,
+      "$u": {
+        ".write": "auth != null && !data.exists() && newData.val() === auth.uid"
+      }
+    }
+  }
+}

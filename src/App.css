@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  background-color: #eef3f7;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  border-bottom: 2px solid #ccd6de;
+  padding: 10px 30px;
+}
+
+.barra h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #2a5d84;
+}
+
+button {
+  background-color: #2a7fc1;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 14px;
+  margin-left: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.contenedor {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.aviso {
+  color: #666;
+}
+
+.formulario,
+.nueva-nota {
+  background-color: white;
+  border: 1px solid #ccd6de;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.formulario {
+  max-width: 340px;
+  margin: 20px auto;
+}
+
+.formulario label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.formulario input {
+  width: 100%;
+  padding: 7px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+
+.formulario button {
+  margin: 15px 10px 0 0;
+}
+
+.error {
+  color: #c0392b;
+}
+
+.nueva-nota textarea {
+  width: 100%;
+  height: 70px;
+  padding: 8px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.fila {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.fila span {
+  margin-right: auto;
+  color: #777;
+  font-size: 13px;
+}
+
+.notas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.nota {
+  border-radius: 5px;
+  padding: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.nota small {
+  color: #555;
+}
+
+.amarillo { background-color: #fff6b3; }
+.rosa { background-color: #ffd6e0; }
+.celeste { background-color: #cfe9ff; }
+.menta { background-color: #d4f5d4; }
+
+@media (max-width: 600px) {
+  .barra {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .contenedor {
+    padding: 10px;
+  }
+}
